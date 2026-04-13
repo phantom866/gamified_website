@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-base: #0A0F1E;
+  --color-accent-teal: #00F5D4;
+  --color-accent-purple: #7B61FF;
+  --color-danger: #FF6B6B;
+  --color-gold: #FFD166;
+  
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-base text-white overflow-x-hidden;
+    font-family: 'Inter', sans-serif; /* fallback body font */
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.1)];
+  }
+
+  .glow-teal {
+    box-shadow: 0 0 20px rgba(0, 245, 212, 0.4);
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 20px rgba(123, 97, 255, 0.4);
+  }
+  
+  .glow-gold {
+    box-shadow: 0 0 20px rgba(255, 209, 102, 0.4);
+  }
+}
